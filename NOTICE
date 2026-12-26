@@ -1,0 +1,14 @@
+This repository contains GAMSPy translations of Python samples of Google OR-Tools
+(https://github.com/google/or-tools, commit 017b6e219a35be26bc8ae6ce5b23218e8f606549),
+Copyright 2010-2025 Google LLC, licensed under the Apache License, Version 2.0.
+
+The models in models/contrib are translations of the contributed scripts in examples/contrib of the same project
+(release v9.15, commit 551ad10d94835c99e5e1e684500d3db398c0e345), licensed under the Apache License, Version 2.0:
+Copyright 2010, 2011 Hakan Kjellerstrand
+Copyright 2010 Pierre Schaus
+Copyright 2018 Turadg Aleahmad
+Copyright 2018 Gergo Rozner
+Some of these scripts name a Google developer or Google LLC in addition, and some name nobody.
+
+All files under models/ were rewritten for GAMSPy and differ from the originals. The data in
+models/ and data/ was taken from the original files. OR-Tools ships no NOTICE file.

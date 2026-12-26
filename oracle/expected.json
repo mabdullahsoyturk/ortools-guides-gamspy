@@ -1,0 +1,2393 @@
+{
+ "models/algorithms/knapsack.py": {
+  "source": "ortools/algorithms/samples/knapsack.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 7534
+  }
+ },
+ "models/algorithms/simple_knapsack_program.py": {
+  "source": "ortools/algorithms/samples/simple_knapsack_program.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 847
+  }
+ },
+ "models/examples/appointments.py": {
+  "source": "examples/python/appointments.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 347.2,
+   "n_day_plans": 6
+  }
+ },
+ "models/examples/arc_flow_cutting_stock.py": {
+  "source": "examples/python/arc_flow_cutting_stock_sat.py",
+  "kind": "executed",
+  "note": "CP-SAT stops with a gap below 1000, but the values differ by multiples of 1000",
+  "expected": {
+   "objective": 1450
+  }
+ },
+ "models/examples/assignment_with_constraints.py": {
+  "source": "examples/python/assignment_with_constraints_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 239
+  }
+ },
+ "models/examples/balance_group.py": {
+  "source": "examples/python/balance_group_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 1
+  }
+ },
+ "models/examples/bus_driver_scheduling.py": {
+  "source": "examples/python/bus_driver_scheduling_sat.py",
+  "kind": "executed",
+  "expected": {
+   "n_drivers": 5,
+   "objective": 1307
+  }
+ },
+ "models/examples/car_sequencing_optimization.py": {
+  "source": "examples/python/car_sequencing_optimization_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 46
+  }
+ },
+ "models/examples/chemical_balance.py": {
+  "source": "examples/python/chemical_balance_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 6250300
+  }
+ },
+ "models/examples/clustering.py": {
+  "source": "examples/python/clustering_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 3295724
+  }
+ },
+ "models/examples/cover_rectangle.py": {
+  "source": "examples/python/cover_rectangle_sat.py",
+  "kind": "executed",
+  "note": "Several covers with five squares exist.",
+  "expected": {
+   "objective": 5
+  }
+ },
+ "models/examples/cryptarithm.py": {
+  "source": "examples/python/cryptarithm_sat.py",
+  "kind": "executed",
+  "expected": {
+   "SEND": 9567,
+   "MORE": 1085,
+   "MONEY": 10652
+  }
+ },
+ "models/examples/flexible_job_shop.py": {
+  "source": "examples/python/flexible_job_shop_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 6
+  }
+ },
+ "models/examples/gate_scheduling.py": {
+  "source": "examples/python/gate_scheduling_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 28
+  }
+ },
+ "models/examples/golomb.py": {
+  "source": "examples/python/golomb_sat.py, examples/python/golomb8.py",
+  "kind": "executed",
+  "note": "order 7 instead of 8; golomb8.py has a fixed order and was not executed",
+  "expected": {
+   "objective": 25
+  }
+ },
+ "models/examples/hidato.py": {
+  "source": "examples/python/hidato_sat.py",
+  "kind": "executed",
+  "expected": {
+   "puzzle_1": [
+    [
+     6,
+     7,
+     9
+    ],
+    [
+     5,
+     2,
+     8
+    ],
+    [
+     1,
+     4,
+     3
+    ]
+   ],
+   "puzzle_2": [
+    [
+     45,
+     44,
+     41,
+     40,
+     39,
+     30,
+     31
+    ],
+    [
+     46,
+     43,
+     42,
+     28,
+     29,
+     38,
+     32
+    ],
+    [
+     47,
+     1,
+     3,
+     26,
+     27,
+     33,
+     37
+    ],
+    [
+     48,
+     2,
+     25,
+     4,
+     34,
+     35,
+     36
+    ],
+    [
+     49,
+     16,
+     24,
+     23,
+     5,
+     6,
+     8
+    ],
+    [
+     17,
+     19,
+     15,
+     22,
+     12,
+     7,
+     9
+    ],
+    [
+     18,
+     20,
+     21,
+     14,
+     13,
+     11,
+     10
+    ]
+   ],
+   "puzzle_3": [
+    [
+     6,
+     7,
+     20,
+     19,
+     17
+    ],
+    [
+     5,
+     21,
+     8,
+     16,
+     18
+    ],
+    [
+     22,
+     4,
+     15,
+     9,
+     10
+    ],
+    [
+     23,
+     3,
+     1,
+     14,
+     11
+    ],
+    [
+     24,
+     25,
+     2,
+     13,
+     12
+    ]
+   ],
+   "puzzle_4": [
+    [
+     21,
+     20,
+     19,
+     13,
+     14
+    ],
+    [
+     22,
+     18,
+     12,
+     16,
+     15
+    ],
+    [
+     23,
+     11,
+     17,
+     4,
+     5
+    ],
+    [
+     10,
+     24,
+     7,
+     6,
+     3
+    ],
+    [
+     9,
+     8,
+     25,
+     1,
+     2
+    ]
+   ],
+   "puzzle_5": [
+    [
+     25,
+     26,
+     29,
+     28,
+     20,
+     18
+    ],
+    [
+     24,
+     30,
+     27,
+     21,
+     17,
+     19
+    ],
+    [
+     31,
+     23,
+     22,
+     13,
+     14,
+     16
+    ],
+    [
+     32,
+     33,
+     8,
+     12,
+     15,
+     1
+    ],
+    [
+     34,
+     7,
+     9,
+     5,
+     11,
+     2
+    ],
+    [
+     35,
+     36,
+     6,
+     10,
+     4,
+     3
+    ]
+   ],
+   "puzzle_6": [
+    [
+     64,
+     62,
+     61,
+     60,
+     58,
+     56,
+     55,
+     54
+    ],
+    [
+     1,
+     63,
+     5,
+     59,
+     15,
+     57,
+     53,
+     52
+    ],
+    [
+     2,
+     4,
+     6,
+     14,
+     16,
+     17,
+     18,
+     51
+    ],
+    [
+     3,
+     7,
+     11,
+     13,
+     20,
+     19,
+     49,
+     50
+    ],
+    [
+     8,
+     10,
+     12,
+     24,
+     22,
+     21,
+     48,
+     40
+    ],
+    [
+     9,
+     26,
+     25,
+     32,
+     23,
+     47,
+     39,
+     41
+    ],
+    [
+     27,
+     29,
+     31,
+     33,
+     36,
+     38,
+     46,
+     42
+    ],
+    [
+     28,
+     30,
+     34,
+     35,
+     37,
+     45,
+     44,
+     43
+    ]
+   ]
+  }
+ },
+ "models/examples/horse_jumping_show.py": {
+  "source": "examples/python/horse_jumping_show.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 3735
+  }
+ },
+ "models/examples/integer_programming.py": {
+  "source": "examples/python/integer_programming.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 6,
+   "x1": 6,
+   "x2": 0
+  }
+ },
+ "models/examples/jobshop_ft06.py": {
+  "source": "examples/python/jobshop_ft06_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 55
+  }
+ },
+ "models/examples/jobshop_ft06_distance.py": {
+  "source": "examples/python/jobshop_ft06_distance_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 66
+  }
+ },
+ "models/examples/knapsack_2d.py": {
+  "source": "examples/python/knapsack_2d_sat.py",
+  "kind": "derived",
+  "note": "The sample does not prove optimality. The upper bound of a knapsack problem over the areas can be packed.",
+  "expected": {
+   "objective": 4617.936
+  }
+ },
+ "models/examples/line_balancing.py": {
+  "source": "examples/python/line_balancing_sat.py",
+  "kind": "executed",
+  "note": "instance salbp_20_1.alb",
+  "expected": {
+   "objective": 3
+  }
+ },
+ "models/examples/linear_programming.py": {
+  "source": "examples/python/linear_programming.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 733.333333333,
+   "x": [
+    33.3333333333,
+    66.6666666667,
+    0
+   ],
+   "dual": [
+    0.666667,
+    0,
+    3.333333
+   ],
+   "activity": [
+    600,
+    200,
+    100
+   ]
+  }
+ },
+ "models/examples/magic_sequence_distribute.py": {
+  "source": "examples/python/magic_sequence_distribute.py",
+  "kind": "executed",
+  "expected": {
+   "sequence": [
+    96,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "models/examples/maximize_combinations.py": {
+  "source": "examples/python/maximize_combinations_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 2
+  }
+ },
+ "models/examples/maze_escape.py": {
+  "source": "examples/python/maze_escape_sat.py",
+  "kind": "executed",
+  "note": "Any path is a solution; its length is compared.",
+  "expected": {
+   "n_blocks": 64,
+   "boxes_in_order": true
+  }
+ },
+ "models/examples/memory_layout.py": {
+  "source": "examples/python/memory_layout_and_infeasibility_sat.py",
+  "kind": "executed",
+  "expected": {
+   "all_blocks": "INFEASIBLE",
+   "objective": 6
+  }
+ },
+ "models/examples/music_playlist.py": {
+  "source": "examples/python/music_playlist_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 52
+  }
+ },
+ "models/examples/no_wait_baking.py": {
+  "source": "examples/python/no_wait_baking_scheduling_sat.py",
+  "kind": "executed",
+  "note": "four of the nine orders and one of the two bakers",
+  "expected": {
+   "objective": 15
+  }
+ },
+ "models/examples/pell_equation.py": {
+  "source": "examples/python/pell_equation_sat.py",
+  "kind": "executed",
+  "note": "with --max_value=100",
+  "expected": {
+   "c_1": "INFEASIBLE",
+   "c_7": [
+    8,
+    3
+   ]
+  }
+ },
+ "models/examples/pentominoes.py": {
+  "source": "examples/python/pentominoes_sat.py",
+  "kind": "executed",
+  "note": "Several tilings exist; feasibility is compared.",
+  "expected": {
+   "n_pieces": 12,
+   "n_cells": 60
+  }
+ },
+ "models/examples/qubo.py": {
+  "source": "examples/python/qubo_sat.py",
+  "kind": "executed",
+  "note": "the first 40 of 75 variables",
+  "expected": {
+   "objective": -3504.83478
+  }
+ },
+ "models/examples/rcpsp.py": {
+  "source": "examples/python/rcpsp_sat.py",
+  "kind": "executed",
+  "note": "instance j301_1 of PSPLIB",
+  "expected": {
+   "objective": 43
+  }
+ },
+ "models/examples/shift_scheduling.py": {
+  "source": "examples/python/shift_scheduling_sat.py",
+  "kind": "executed",
+  "note": "two weeks instead of three",
+  "expected": {
+   "objective": 25
+  }
+ },
+ "models/examples/single_machine_scheduling.py": {
+  "source": "examples/python/single_machine_scheduling_with_setup_release_due_dates_sat.py",
+  "kind": "executed",
+  "note": "the first 11 of 15 jobs",
+  "expected": {
+   "objective": 78871
+  }
+ },
+ "models/examples/spillover.py": {
+  "source": "examples/python/spillover_sat.py",
+  "kind": "executed",
+  "note": "60 instead of 100 machine types, 250 instead of 500 VM types, 5 instead of 10 machine types per VM",
+  "expected": {
+   "objective": 1978.45399882
+  }
+ },
+ "models/examples/spread_robots.py": {
+  "source": "examples/python/spread_robots_sat.py",
+  "kind": "executed",
+  "expected": {
+   "square_distance": 89
+  }
+ },
+ "models/examples/steel_mill_slab.py": {
+  "source": "examples/python/steel_mill_slab_sat.py",
+  "kind": "executed",
+  "note": "instance 3 of the sample",
+  "expected": {
+   "objective": 20
+  }
+ },
+ "models/examples/sudoku.py": {
+  "source": "examples/python/sudoku_sat.py",
+  "kind": "executed",
+  "expected": {
+   "grid": [
+    [
+     8,
+     6,
+     1,
+     4,
+     5,
+     9,
+     7,
+     2,
+     3
+    ],
+    [
+     4,
+     5,
+     2,
+     3,
+     1,
+     7,
+     6,
+     9,
+     8
+    ],
+    [
+     7,
+     9,
+     3,
+     6,
+     8,
+     2,
+     5,
+     1,
+     4
+    ],
+    [
+     2,
+     1,
+     6,
+     8,
+     3,
+     5,
+     4,
+     7,
+     9
+    ],
+    [
+     9,
+     8,
+     4,
+     2,
+     7,
+     6,
+     1,
+     3,
+     5
+    ],
+    [
+     3,
+     7,
+     5,
+     1,
+     9,
+     4,
+     8,
+     6,
+     2
+    ],
+    [
+     5,
+     4,
+     7,
+     9,
+     2,
+     1,
+     3,
+     8,
+     6
+    ],
+    [
+     1,
+     3,
+     9,
+     5,
+     6,
+     8,
+     2,
+     4,
+     7
+    ],
+    [
+     6,
+     2,
+     8,
+     7,
+     4,
+     3,
+     9,
+     5,
+     1
+    ]
+   ]
+  }
+ },
+ "models/examples/task_allocation.py": {
+  "source": "examples/python/task_allocation_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 17
+  }
+ },
+ "models/examples/tasks_and_workers_assignment.py": {
+  "source": "examples/python/tasks_and_workers_assignment_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 40000
+  }
+ },
+ "models/examples/test_scheduling.py": {
+  "source": "examples/python/test_scheduling_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 460
+  }
+ },
+ "models/examples/tree_ensemble_optimization.py": {
+  "source": "examples/python/tree_ensemble_optimization_sat.py",
+  "kind": "executed",
+  "note": "upstream scales by 1e6",
+  "expected": {
+   "objective": -7.5
+  }
+ },
+ "models/examples/vendor_scheduling.py": {
+  "source": "examples/python/vendor_scheduling_sat.py",
+  "kind": "executed",
+  "expected": {
+   "solutions": [
+    [
+     3,
+     0,
+     4,
+     0,
+     2,
+     0
+    ],
+    [
+     3,
+     1,
+     4,
+     0,
+     1,
+     0
+    ],
+    [
+     3,
+     2,
+     4,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     0,
+     4,
+     0,
+     1,
+     0
+    ],
+    [
+     4,
+     1,
+     4,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     4,
+     0,
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ "models/examples/wedding_optimal_chart.py": {
+  "source": "examples/python/wedding_optimal_chart_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 276
+  }
+ },
+ "models/examples/weighted_latency.py": {
+  "source": "examples/python/weighted_latency_problem_sat.py",
+  "kind": "derived",
+  "note": "The sample finds this value but does not prove it; proven by dynamic programming over subsets.",
+  "expected": {
+   "objective": 33.7002967359
+  }
+ },
+ "models/examples/zebra.py": {
+  "source": "examples/python/zebra_sat.py",
+  "kind": "executed",
+  "expected": {
+   "drinks_water": "norwegian",
+   "owns_zebra": "japanese",
+   "house": {
+    "red": 3,
+    "green": 5,
+    "yellow": 1,
+    "blue": 2,
+    "ivory": 4,
+    "englishman": 3,
+    "spaniard": 4,
+    "japanese": 5,
+    "ukrainian": 2,
+    "norwegian": 1,
+    "dog": 4,
+    "snails": 3,
+    "fox": 1,
+    "zebra": 5,
+    "horse": 2,
+    "tea": 2,
+    "coffee": 5,
+    "water": 1,
+    "milk": 3,
+    "fruit_juice": 4,
+    "old_gold": 3,
+    "kools": 1,
+    "chesterfields": 2,
+    "lucky_strike": 4,
+    "parliaments": 5
+   }
+  }
+ },
+ "models/graph/assignment_linear_sum_assignment.py": {
+  "source": "ortools/graph/samples/assignment_linear_sum_assignment.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 265
+  }
+ },
+ "models/graph/assignment_min_flow.py": {
+  "source": "ortools/graph/samples/assignment_min_flow.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 265
+  }
+ },
+ "models/graph/balance_min_flow.py": {
+  "source": "ortools/graph/samples/balance_min_flow.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 250
+  }
+ },
+ "models/graph/pyflow_example.py": {
+  "source": "examples/python/pyflow_example.py, examples/python/linear_assignment_api.py",
+  "kind": "executed",
+  "expected": {
+   "max_flow": 10,
+   "min_cost": 275
+  }
+ },
+ "models/graph/simple_max_flow_program.py": {
+  "source": "ortools/graph/samples/simple_max_flow_program.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 60
+  }
+ },
+ "models/graph/simple_min_cost_flow_program.py": {
+  "source": "ortools/graph/samples/simple_min_cost_flow_program.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 150
+  }
+ },
+ "models/linear_solver/assignment.py": {
+  "source": "ortools/linear_solver/samples/assignment_mip.py, ortools/linear_solver/samples/assignment_mb.py, ortools/sat/samples/assignment_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 265
+  }
+ },
+ "models/linear_solver/assignment_groups.py": {
+  "source": "ortools/linear_solver/samples/assignment_groups_mip.py, ortools/sat/samples/assignment_groups_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 239
+  }
+ },
+ "models/linear_solver/assignment_task_sizes.py": {
+  "source": "ortools/linear_solver/samples/assignment_task_sizes_mip.py, ortools/sat/samples/assignment_task_sizes_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 326
+  }
+ },
+ "models/linear_solver/assignment_teams.py": {
+  "source": "ortools/linear_solver/samples/assignment_teams_mip.py, ortools/sat/samples/assignment_teams_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 250
+  }
+ },
+ "models/linear_solver/basic_example.py": {
+  "source": "ortools/linear_solver/samples/basic_example.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 4,
+   "x": 1,
+   "y": 1
+  }
+ },
+ "models/linear_solver/bin_packing.py": {
+  "source": "ortools/linear_solver/samples/bin_packing_mb.py, ortools/linear_solver/samples/bin_packing_mip.py, ortools/sat/samples/bin_packing_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 4
+  }
+ },
+ "models/linear_solver/integer_programming_example.py": {
+  "source": "ortools/linear_solver/samples/integer_programming_example.py, ortools/sat/samples/cp_sat_example.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 35,
+   "x": 7,
+   "y": 3,
+   "z": 5
+  }
+ },
+ "models/linear_solver/linear_programming_example.py": {
+  "source": "ortools/linear_solver/samples/linear_programming_example.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 34,
+   "x": 6,
+   "y": 4
+  }
+ },
+ "models/linear_solver/mip_var_array.py": {
+  "source": "ortools/linear_solver/samples/mip_var_array.py",
+  "kind": "executed",
+  "note": "Several solutions are optimal.",
+  "expected": {
+   "objective": 260
+  }
+ },
+ "models/linear_solver/multiple_knapsack.py": {
+  "source": "ortools/linear_solver/samples/multiple_knapsack_mip.py, ortools/sat/samples/multiple_knapsack_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 395
+  }
+ },
+ "models/linear_solver/simple_lp_program.py": {
+  "source": "ortools/linear_solver/samples/simple_lp_program.py, ortools/linear_solver/samples/simple_lp_program_mb.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 25,
+   "x": 0,
+   "y": 2.5,
+   "dual_ct": 1.42857142857
+  }
+ },
+ "models/linear_solver/simple_mip_program.py": {
+  "source": "ortools/linear_solver/samples/simple_mip_program.py, ortools/linear_solver/samples/simple_mip_program_mb.py, ortools/linear_solver/samples/clone_model_mb.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 23,
+   "x": 3,
+   "y": 2,
+   "clone_objective": 23
+  }
+ },
+ "models/linear_solver/stigler_diet.py": {
+  "source": "ortools/linear_solver/samples/stigler_diet.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 0.108662278207,
+   "annual_cost": 39.6617315455,
+   "annual_spending": {
+    "Wheat Flour (Enriched)": 10.7744575119,
+    "Liver (Beef)": 0.690783411107,
+    "Cabbage": 4.09326886484,
+    "Spinach": 1.82779607035,
+    "Navy Beans, Dried": 22.2754256872
+   }
+  }
+ },
+ "models/routing/cvrp_reload.py": {
+  "source": "ortools/routing/samples/cvrp_reload.py",
+  "kind": "derived",
+  "note": "cost found by the heuristic upstream: 296068 (full instance); the proven value is for the first 6 customers, 2 vehicles",
+  "expected": {
+   "objective": 158304
+  }
+ },
+ "models/routing/cvrptw.py": {
+  "source": "ortools/routing/samples/cvrptw.py",
+  "kind": "derived",
+  "note": "cost found by the heuristic upstream: 6596",
+  "expected": {
+   "objective": 6596
+  }
+ },
+ "models/routing/cvrptw_break.py": {
+  "source": "ortools/routing/samples/cvrptw_break.py",
+  "kind": "derived",
+  "note": "cost found by the heuristic upstream: 6596",
+  "expected": {
+   "objective": 6596
+  }
+ },
+ "models/routing/prize_collecting_tsp.py": {
+  "source": "examples/python/prize_collecting_tsp_sat.py, examples/python/prize_collecting_tsp.py",
+  "kind": "executed",
+  "note": "the first 24 of 40 cities; prize_collecting_tsp.py is the heuristic version and was not executed",
+  "expected": {
+   "objective": 620698
+  }
+ },
+ "models/routing/prize_collecting_vrp.py": {
+  "source": "examples/python/prize_collecting_vrp_sat.py, examples/python/prize_collecting_vrp.py",
+  "kind": "executed",
+  "note": "the first 16 of 40 cities, 2 vehicles; prize_collecting_vrp.py is the heuristic version and was not executed",
+  "expected": {
+   "objective": 537370
+  }
+ },
+ "models/routing/simple_routing_program.py": {
+  "source": "ortools/routing/samples/simple_routing_program.py",
+  "kind": "derived",
+  "note": "cost found by the heuristic upstream: 8",
+  "expected": {
+   "objective": 8
+  }
+ },
+ "models/routing/tsp.py": {
+  "source": "ortools/routing/samples/tsp.py, ortools/routing/samples/tsp_distance_matrix.py",
+  "kind": "derived",
+  "note": "cost found by the heuristic upstream: 4384, 4384",
+  "expected": {
+   "objective": 4384
+  }
+ },
+ "models/routing/tsp_circuit_board.py": {
+  "source": "ortools/routing/samples/tsp_circuit_board.py",
+  "kind": "derived",
+  "note": "cost found by the heuristic upstream: 2784",
+  "expected": {
+   "objective": 2556
+  }
+ },
+ "models/routing/tsp_cities.py": {
+  "source": "ortools/routing/samples/tsp_cities.py",
+  "kind": "derived",
+  "note": "cost found by the heuristic upstream: 7293",
+  "expected": {
+   "objective": 7293
+  }
+ },
+ "models/routing/tsp_sat.py": {
+  "source": "examples/python/tsp_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 216449
+  }
+ },
+ "models/routing/vrp.py": {
+  "source": "ortools/routing/samples/vrp.py",
+  "kind": "derived",
+  "note": "cost found by the heuristic upstream: 4384",
+  "expected": {
+   "objective": 4384
+  }
+ },
+ "models/routing/vrp_breaks.py": {
+  "source": "ortools/routing/samples/vrp_breaks.py",
+  "kind": "derived",
+  "note": "cost found by the heuristic upstream: 1988 (full instance); the proven value is for the first 8 customers, 2 vehicles",
+  "expected": {
+   "objective": 1719
+  }
+ },
+ "models/routing/vrp_breaks_from_start.py": {
+  "source": "ortools/routing/samples/vrp_breaks_from_start.py",
+  "kind": "derived",
+  "note": "cost found by the heuristic upstream: 1389 (full instance); the proven value is for the first 8 customers, 2 vehicles",
+  "expected": {
+   "objective": 1089
+  }
+ },
+ "models/routing/vrp_capacity.py": {
+  "source": "ortools/routing/samples/vrp_capacity.py",
+  "kind": "derived",
+  "note": "cost found by the heuristic upstream: 6460",
+  "expected": {
+   "objective": 6208
+  }
+ },
+ "models/routing/vrp_drop_nodes.py": {
+  "source": "ortools/routing/samples/vrp_drop_nodes.py",
+  "kind": "derived",
+  "note": "cost found by the heuristic upstream: 7936",
+  "expected": {
+   "objective": 7548
+  }
+ },
+ "models/routing/vrp_global_span.py": {
+  "source": "ortools/routing/samples/vrp_global_span.py, ortools/routing/samples/vrp_initial_routes.py, ortools/routing/samples/vrp_solution_callback.py",
+  "kind": "derived",
+  "note": "cost found by the heuristic upstream: 177500, 177500.0, 194116",
+  "expected": {
+   "objective": 161408
+  }
+ },
+ "models/routing/vrp_items_to_deliver.py": {
+  "source": "ortools/routing/samples/vrp_items_to_deliver.py",
+  "kind": "derived",
+  "note": "cost found by the heuristic upstream: 167208",
+  "expected": {
+   "objective": 128020
+  }
+ },
+ "models/routing/vrp_node_max.py": {
+  "source": "ortools/routing/samples/vrp_node_max.py",
+  "kind": "derived",
+  "note": "cost found by the heuristic upstream: 383760",
+  "expected": {
+   "objective": 381024
+  }
+ },
+ "models/routing/vrp_pickup_delivery.py": {
+  "source": "ortools/routing/samples/vrp_pickup_delivery.py",
+  "kind": "derived",
+  "note": "cost found by the heuristic upstream: 226116 (full instance); the proven value is for the first 10 customers, 3 vehicles",
+  "expected": {
+   "objective": 182884
+  }
+ },
+ "models/routing/vrp_pickup_delivery_fifo.py": {
+  "source": "ortools/routing/samples/vrp_pickup_delivery_fifo.py",
+  "kind": "derived",
+  "note": "cost found by the heuristic upstream: 210892 (full instance); the proven value is for the first 10 customers, 3 vehicles",
+  "expected": {
+   "objective": 199272
+  }
+ },
+ "models/routing/vrp_pickup_delivery_lifo.py": {
+  "source": "ortools/routing/samples/vrp_pickup_delivery_lifo.py",
+  "kind": "derived",
+  "note": "cost found by the heuristic upstream: 226116 (full instance); the proven value is for the first 10 customers, 3 vehicles",
+  "expected": {
+   "objective": 182884
+  }
+ },
+ "models/routing/vrp_resources.py": {
+  "source": "ortools/routing/samples/vrp_resources.py",
+  "kind": "derived",
+  "note": "cost found by the heuristic upstream: 71",
+  "expected": {
+   "objective": 71
+  }
+ },
+ "models/routing/vrp_starts_ends.py": {
+  "source": "ortools/routing/samples/vrp_starts_ends.py",
+  "kind": "derived",
+  "note": "cost found by the heuristic upstream: 115794",
+  "expected": {
+   "objective": 115794
+  }
+ },
+ "models/routing/vrp_time_windows.py": {
+  "source": "ortools/routing/samples/vrp_time_windows.py, ortools/routing/samples/vrptw_store_solution_data.py",
+  "kind": "derived",
+  "note": "cost found by the heuristic upstream: 71, 71",
+  "expected": {
+   "objective": 71
+  }
+ },
+ "models/routing/vrp_time_windows_per_vehicles.py": {
+  "source": "ortools/routing/samples/vrp_time_windows_per_vehicles.py",
+  "kind": "derived",
+  "note": "cost found by the heuristic upstream: 469",
+  "expected": {
+   "objective": 466
+  }
+ },
+ "models/routing/vrp_tokens.py": {
+  "source": "ortools/routing/samples/vrp_tokens.py",
+  "kind": "derived",
+  "note": "cost found by the heuristic upstream: 9210",
+  "expected": {
+   "objective": 6220
+  }
+ },
+ "models/routing/vrp_with_time_limit.py": {
+  "source": "ortools/routing/samples/vrp_with_time_limit.py",
+  "kind": "derived",
+  "note": "cost found by the heuristic upstream: 723",
+  "expected": {
+   "objective": 524
+  }
+ },
+ "models/sat/all_different_except_zero_sample_sat.py": {
+  "source": "ortools/sat/samples/all_different_except_zero_sample_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 27
+  }
+ },
+ "models/sat/assumptions_sample_sat.py": {
+  "source": "ortools/sat/samples/assumptions_sample_sat.py",
+  "kind": "executed",
+  "expected": {
+   "status": "INFEASIBLE",
+   "sufficient_assumptions": [
+    "a",
+    "b",
+    "c"
+   ]
+  }
+ },
+ "models/sat/binpacking_problem_sat.py": {
+  "source": "ortools/sat/samples/binpacking_problem_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 1
+  }
+ },
+ "models/sat/bool_and_int_var_product_sample_sat.py": {
+  "source": "ortools/sat/samples/bool_and_int_var_product_sample_sat.py",
+  "kind": "executed",
+  "expected": {
+   "solutions": [
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     3,
+     0
+    ],
+    [
+     0,
+     5,
+     0
+    ],
+    [
+     0,
+     6,
+     0
+    ],
+    [
+     0,
+     7,
+     0
+    ],
+    [
+     0,
+     9,
+     0
+    ],
+    [
+     0,
+     10,
+     0
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     2,
+     2
+    ],
+    [
+     1,
+     3,
+     3
+    ],
+    [
+     1,
+     5,
+     5
+    ],
+    [
+     1,
+     6,
+     6
+    ],
+    [
+     1,
+     7,
+     7
+    ],
+    [
+     1,
+     9,
+     9
+    ],
+    [
+     1,
+     10,
+     10
+    ]
+   ]
+  }
+ },
+ "models/sat/boolean_constraints.py": {
+  "source": "ortools/sat/samples/boolean_product_sample_sat.py, ortools/sat/samples/bool_or_sample_sat.py, ortools/sat/samples/reified_sample_sat.py",
+  "kind": "executed",
+  "note": "Two of the samples only build their model; the oracle rebuilds these two and enumerates the solutions.",
+  "expected": {
+   "product_xyp": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     1
+    ]
+   ],
+   "bool_or_xy": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "reified_xyb": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     0
+    ]
+   ]
+  }
+ },
+ "models/sat/channeling_sample_sat.py": {
+  "source": "ortools/sat/samples/channeling_sample_sat.py",
+  "kind": "executed",
+  "expected": {
+   "solutions": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0
+    ],
+    [
+     4,
+     0,
+     0
+    ],
+    [
+     5,
+     5,
+     1
+    ],
+    [
+     6,
+     4,
+     1
+    ],
+    [
+     7,
+     3,
+     1
+    ],
+    [
+     8,
+     2,
+     1
+    ],
+    [
+     9,
+     1,
+     1
+    ],
+    [
+     10,
+     0,
+     1
+    ]
+   ]
+  }
+ },
+ "models/sat/clone_model_sample_sat.py": {
+  "source": "ortools/sat/samples/clone_model_sample_sat.py, ortools/sat/samples/solution_hinting_sample_sat.py, ortools/sat/samples/solve_and_print_intermediate_solutions_sample_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 11,
+   "clone_objective": 8
+  }
+ },
+ "models/sat/cp_is_fun_sat.py": {
+  "source": "ortools/sat/samples/cp_is_fun_sat.py, ortools/constraint_solver/samples/cp_is_fun_cp.py",
+  "kind": "executed",
+  "expected": {
+   "n_solutions": 72,
+   "solutions": [
+    "2374968105",
+    "2375948106",
+    "2375986104",
+    "2376985104",
+    "2378945106",
+    "2378964105",
+    "2473968105",
+    "2478963105",
+    "2573948106",
+    "2573986104",
+    "2576983104",
+    "2578943106",
+    "2673985104",
+    "2675983104",
+    "2873945106",
+    "2873964105",
+    "2874963105",
+    "2875943106",
+    "3265987104",
+    "3267985104",
+    "3465928107",
+    "3468925107",
+    "3562987104",
+    "3564928107",
+    "3567982104",
+    "3568924107",
+    "3762985104",
+    "3765982104",
+    "3864925107",
+    "3865924107",
+    "4356928107",
+    "4358926107",
+    "4653928107",
+    "4658923107",
+    "4853926107",
+    "4856923107",
+    "5346928107",
+    "5348926107",
+    "5643928107",
+    "5648923107",
+    "5843926107",
+    "5846923107",
+    "6235987104",
+    "6237985104",
+    "6435928107",
+    "6438925107",
+    "6532987104",
+    "6534928107",
+    "6537982104",
+    "6538924107",
+    "6732985104",
+    "6735982104",
+    "6834925107",
+    "6835924107",
+    "7324968105",
+    "7325948106",
+    "7325986104",
+    "7326985104",
+    "7328945106",
+    "7328964105",
+    "7423968105",
+    "7428963105",
+    "7523948106",
+    "7523986104",
+    "7526983104",
+    "7528943106",
+    "7623985104",
+    "7625983104",
+    "7823945106",
+    "7823964105",
+    "7824963105",
+    "7825943106"
+   ]
+  }
+ },
+ "models/sat/cumulative_variable_profile_sample_sat.py": {
+  "source": "ortools/sat/samples/cumulative_variable_profile_sample_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 53
+  }
+ },
+ "models/sat/earliness_tardiness_cost_sample_sat.py": {
+  "source": "ortools/sat/samples/earliness_tardiness_cost_sample_sat.py",
+  "kind": "executed",
+  "expected": {
+   "solutions": [
+    [
+     0,
+     40
+    ],
+    [
+     1,
+     32
+    ],
+    [
+     2,
+     24
+    ],
+    [
+     3,
+     16
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     13,
+     0
+    ],
+    [
+     14,
+     0
+    ],
+    [
+     15,
+     0
+    ],
+    [
+     16,
+     12
+    ],
+    [
+     17,
+     24
+    ],
+    [
+     18,
+     36
+    ],
+    [
+     19,
+     48
+    ],
+    [
+     20,
+     60
+    ]
+   ]
+  }
+ },
+ "models/sat/index_first_boolvar_true_sample_sat.py": {
+  "source": "ortools/sat/samples/index_first_boolvar_true_sample_sat.py",
+  "kind": "executed",
+  "expected": {
+   "index": {
+    "00000": 5,
+    "00001": 4,
+    "00010": 3,
+    "00011": 3,
+    "00100": 2,
+    "00101": 2,
+    "00110": 2,
+    "00111": 2,
+    "01000": 1,
+    "01001": 1,
+    "01010": 1,
+    "01011": 1,
+    "01100": 1,
+    "01101": 1,
+    "01110": 1,
+    "01111": 1,
+    "10000": 0,
+    "10001": 0,
+    "10010": 0,
+    "10011": 0,
+    "10100": 0,
+    "10101": 0,
+    "10110": 0,
+    "10111": 0,
+    "11000": 0,
+    "11001": 0,
+    "11010": 0,
+    "11011": 0,
+    "11100": 0,
+    "11101": 0,
+    "11110": 0,
+    "11111": 0
+   }
+  }
+ },
+ "models/sat/minimal_jobshop_sat.py": {
+  "source": "ortools/sat/samples/minimal_jobshop_sat.py, examples/python/jobshop_with_maintenance_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 11,
+   "objective_with_maintenance": 15
+  }
+ },
+ "models/sat/no_overlap_sample_sat.py": {
+  "source": "ortools/sat/samples/no_overlap_sample_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 11
+  }
+ },
+ "models/sat/non_linear_sat.py": {
+  "source": "ortools/sat/samples/non_linear_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 25,
+   "x": 5,
+   "y": 5
+  }
+ },
+ "models/sat/nqueens_sat.py": {
+  "source": "ortools/sat/samples/nqueens_sat.py, ortools/constraint_solver/samples/nqueens_cp.py, examples/python/nqueens_sat.py",
+  "kind": "executed",
+  "expected": {
+   "n_solutions": 92,
+   "rows_by_column": [
+    "04752613",
+    "05726314",
+    "06357142",
+    "06471352",
+    "13572064",
+    "14602753",
+    "14630752",
+    "15063724",
+    "15720364",
+    "16257403",
+    "16470352",
+    "17502463",
+    "20647135",
+    "24170635",
+    "24175360",
+    "24603175",
+    "24730615",
+    "25147063",
+    "25160374",
+    "25164073",
+    "25307461",
+    "25317460",
+    "25703641",
+    "25704613",
+    "25713064",
+    "26174035",
+    "26175304",
+    "27360514",
+    "30471625",
+    "30475261",
+    "31475026",
+    "31625704",
+    "31625740",
+    "31640752",
+    "31746025",
+    "31750246",
+    "35041726",
+    "35716024",
+    "35720641",
+    "36074152",
+    "36271405",
+    "36415027",
+    "36420571",
+    "37025164",
+    "37046152",
+    "37420615",
+    "40357162",
+    "40731625",
+    "40752613",
+    "41357206",
+    "41362750",
+    "41506372",
+    "41703625",
+    "42057136",
+    "42061753",
+    "42736051",
+    "46027531",
+    "46031752",
+    "46137025",
+    "46152037",
+    "46152073",
+    "46302751",
+    "47302516",
+    "47306152",
+    "50417263",
+    "51602473",
+    "51603742",
+    "52064713",
+    "52073164",
+    "52074136",
+    "52460317",
+    "52470316",
+    "52613704",
+    "52617403",
+    "52630714",
+    "53047162",
+    "53174602",
+    "53602417",
+    "53607142",
+    "57130642",
+    "60275314",
+    "61307425",
+    "61520374",
+    "62057413",
+    "62714053",
+    "63147025",
+    "63175024",
+    "64205713",
+    "71306425",
+    "71420635",
+    "72051463",
+    "73025164"
+   ]
+  }
+ },
+ "models/sat/nurses_sat.py": {
+  "source": "ortools/sat/samples/nurses_sat.py",
+  "kind": "executed",
+  "note": "The five schedules found are arbitrary; only counts are compared.",
+  "expected": {
+   "n_solutions": 5,
+   "shifts_per_nurse": [
+    [
+     2,
+     2,
+     2,
+     3
+    ],
+    [
+     2,
+     2,
+     2,
+     3
+    ],
+    [
+     2,
+     2,
+     2,
+     3
+    ],
+    [
+     2,
+     2,
+     2,
+     3
+    ],
+    [
+     2,
+     2,
+     2,
+     3
+    ]
+   ]
+  }
+ },
+ "models/sat/overlapping_intervals_sample_sat.py": {
+  "source": "ortools/sat/samples/overlapping_intervals_sample_sat.py",
+  "kind": "executed",
+  "expected": {
+   "solutions": [
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     0
+    ],
+    [
+     0,
+     4,
+     0
+    ],
+    [
+     0,
+     5,
+     0
+    ],
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     1,
+     3,
+     1
+    ],
+    [
+     1,
+     4,
+     0
+    ],
+    [
+     1,
+     5,
+     0
+    ],
+    [
+     2,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     2,
+     4,
+     1
+    ],
+    [
+     2,
+     5,
+     0
+    ],
+    [
+     3,
+     0,
+     0
+    ],
+    [
+     3,
+     1,
+     0
+    ],
+    [
+     3,
+     2,
+     1
+    ],
+    [
+     3,
+     3,
+     1
+    ],
+    [
+     3,
+     4,
+     1
+    ],
+    [
+     3,
+     5,
+     1
+    ],
+    [
+     4,
+     0,
+     0
+    ],
+    [
+     4,
+     1,
+     0
+    ],
+    [
+     4,
+     2,
+     0
+    ],
+    [
+     4,
+     3,
+     1
+    ],
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     4,
+     5,
+     1
+    ]
+   ]
+  }
+ },
+ "models/sat/rabbits_and_pheasants_sat.py": {
+  "source": "ortools/sat/samples/rabbits_and_pheasants_sat.py",
+  "kind": "executed",
+  "expected": {
+   "rabbits": 8,
+   "pheasants": 12
+  }
+ },
+ "models/sat/ranking_circuit_sample_sat.py": {
+  "source": "ortools/sat/samples/ranking_circuit_sample_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": -9
+  }
+ },
+ "models/sat/ranking_sample_sat.py": {
+  "source": "ortools/sat/samples/ranking_sample_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": -9
+  }
+ },
+ "models/sat/schedule_requests_sat.py": {
+  "source": "ortools/sat/samples/schedule_requests_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 13
+  }
+ },
+ "models/sat/scheduling_with_calendar_sample_sat.py": {
+  "source": "ortools/sat/samples/scheduling_with_calendar_sample_sat.py",
+  "kind": "executed",
+  "expected": {
+   "solutions": [
+    [
+     8,
+     3,
+     0
+    ],
+    [
+     9,
+     3,
+     0
+    ],
+    [
+     10,
+     3,
+     0
+    ],
+    [
+     11,
+     4,
+     1
+    ],
+    [
+     12,
+     4,
+     1
+    ],
+    [
+     14,
+     3,
+     0
+    ],
+    [
+     15,
+     3,
+     0
+    ]
+   ]
+  }
+ },
+ "models/sat/search_for_all_solutions_sample_sat.py": {
+  "source": "ortools/sat/samples/search_for_all_solutions_sample_sat.py, ortools/constraint_solver/samples/simple_cp_program.py",
+  "kind": "executed",
+  "expected": {
+   "n_solutions": 18,
+   "solutions": [
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     2,
+     2
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     2
+    ],
+    [
+     1,
+     2,
+     0
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     1,
+     2,
+     2
+    ],
+    [
+     2,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     1
+    ],
+    [
+     2,
+     0,
+     2
+    ],
+    [
+     2,
+     1,
+     0
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     2
+    ]
+   ]
+  }
+ },
+ "models/sat/sequences_in_no_overlap_sample_sat.py": {
+  "source": "ortools/sat/samples/sequences_in_no_overlap_sample_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 1
+  }
+ },
+ "models/sat/soft_constraints_sat.py": {
+  "source": "ortools/sat/samples/soft_constraints_sat.py",
+  "kind": "executed",
+  "expected": {
+   "hard_model": "INFEASIBLE",
+   "enforcement_literals": 2,
+   "linear_violations": 3,
+   "quadratic_violations": 6
+  }
+ },
+ "models/sat/step_function_sample_sat.py": {
+  "source": "ortools/sat/samples/step_function_sample_sat.py",
+  "kind": "executed",
+  "expected": {
+   "solutions": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     12,
+     2
+    ],
+    [
+     13,
+     2
+    ],
+    [
+     14,
+     2
+    ],
+    [
+     15,
+     2
+    ],
+    [
+     16,
+     2
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     18,
+     2
+    ],
+    [
+     19,
+     2
+    ],
+    [
+     20,
+     2
+    ]
+   ]
+  }
+ },
+ "models/sat/transitions_in_no_overlap_sample_sat.py": {
+  "source": "ortools/sat/samples/transitions_in_no_overlap_sample_sat.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 10
+  }
+ }
+}

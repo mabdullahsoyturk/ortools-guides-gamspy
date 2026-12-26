@@ -1,0 +1,1750 @@
+{
+ "models/contrib/assignment.py": {
+  "source": "examples/contrib/assignment.py (v9.15)",
+  "kind": "executed",
+  "note": "The optimal assignment is not checked.",
+  "expected": {
+   "objective": 11
+  }
+ },
+ "models/contrib/assignment6_mip.py": {
+  "source": "examples/contrib/assignment6_mip.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "objective": 76
+  }
+ },
+ "models/contrib/bacp.py": {
+  "source": "examples/contrib/bacp.py (v9.15)",
+  "kind": "executed",
+  "note": "The script prints nothing but the search log; a print of the last objective value was added.",
+  "expected": {
+   "objective": 17,
+   "total_credits": 200
+  }
+ },
+ "models/contrib/bus_schedule.py": {
+  "source": "examples/contrib/bus_schedule.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "objective": 26,
+   "n_solutions": 145,
+   "solutions": [
+    [
+     0,
+     8,
+     2,
+     5,
+     7,
+     4
+    ],
+    [
+     0,
+     8,
+     2,
+     6,
+     6,
+     4
+    ],
+    [
+     0,
+     8,
+     2,
+     7,
+     5,
+     4
+    ],
+    [
+     0,
+     8,
+     2,
+     8,
+     4,
+     4
+    ],
+    [
+     0,
+     8,
+     2,
+     9,
+     3,
+     4
+    ],
+    [
+     0,
+     8,
+     2,
+     10,
+     2,
+     4
+    ],
+    [
+     0,
+     8,
+     2,
+     11,
+     1,
+     4
+    ],
+    [
+     0,
+     8,
+     2,
+     12,
+     0,
+     4
+    ],
+    [
+     0,
+     9,
+     1,
+     6,
+     6,
+     4
+    ],
+    [
+     0,
+     9,
+     1,
+     7,
+     5,
+     4
+    ],
+    [
+     0,
+     9,
+     1,
+     8,
+     4,
+     4
+    ],
+    [
+     0,
+     9,
+     1,
+     9,
+     3,
+     4
+    ],
+    [
+     0,
+     9,
+     1,
+     10,
+     2,
+     4
+    ],
+    [
+     0,
+     9,
+     1,
+     11,
+     1,
+     4
+    ],
+    [
+     0,
+     9,
+     1,
+     12,
+     0,
+     4
+    ],
+    [
+     0,
+     10,
+     0,
+     7,
+     5,
+     4
+    ],
+    [
+     0,
+     10,
+     0,
+     8,
+     4,
+     4
+    ],
+    [
+     0,
+     10,
+     0,
+     9,
+     3,
+     4
+    ],
+    [
+     0,
+     10,
+     0,
+     10,
+     2,
+     4
+    ],
+    [
+     0,
+     10,
+     0,
+     11,
+     1,
+     4
+    ],
+    [
+     0,
+     10,
+     0,
+     12,
+     0,
+     4
+    ],
+    [
+     1,
+     7,
+     3,
+     4,
+     8,
+     3
+    ],
+    [
+     1,
+     7,
+     3,
+     5,
+     7,
+     3
+    ],
+    [
+     1,
+     7,
+     3,
+     6,
+     6,
+     3
+    ],
+    [
+     1,
+     7,
+     3,
+     7,
+     5,
+     3
+    ],
+    [
+     1,
+     7,
+     3,
+     8,
+     4,
+     3
+    ],
+    [
+     1,
+     7,
+     3,
+     9,
+     3,
+     3
+    ],
+    [
+     1,
+     7,
+     3,
+     10,
+     2,
+     3
+    ],
+    [
+     1,
+     7,
+     3,
+     11,
+     1,
+     3
+    ],
+    [
+     1,
+     8,
+     2,
+     5,
+     7,
+     3
+    ],
+    [
+     1,
+     8,
+     2,
+     6,
+     6,
+     3
+    ],
+    [
+     1,
+     8,
+     2,
+     7,
+     5,
+     3
+    ],
+    [
+     1,
+     8,
+     2,
+     8,
+     4,
+     3
+    ],
+    [
+     1,
+     8,
+     2,
+     9,
+     3,
+     3
+    ],
+    [
+     1,
+     8,
+     2,
+     10,
+     2,
+     3
+    ],
+    [
+     1,
+     8,
+     2,
+     11,
+     1,
+     3
+    ],
+    [
+     1,
+     9,
+     1,
+     6,
+     6,
+     3
+    ],
+    [
+     1,
+     9,
+     1,
+     7,
+     5,
+     3
+    ],
+    [
+     1,
+     9,
+     1,
+     8,
+     4,
+     3
+    ],
+    [
+     1,
+     9,
+     1,
+     9,
+     3,
+     3
+    ],
+    [
+     1,
+     9,
+     1,
+     10,
+     2,
+     3
+    ],
+    [
+     1,
+     9,
+     1,
+     11,
+     1,
+     3
+    ],
+    [
+     1,
+     10,
+     0,
+     7,
+     5,
+     3
+    ],
+    [
+     1,
+     10,
+     0,
+     8,
+     4,
+     3
+    ],
+    [
+     1,
+     10,
+     0,
+     9,
+     3,
+     3
+    ],
+    [
+     1,
+     10,
+     0,
+     10,
+     2,
+     3
+    ],
+    [
+     1,
+     10,
+     0,
+     11,
+     1,
+     3
+    ],
+    [
+     2,
+     6,
+     4,
+     3,
+     9,
+     2
+    ],
+    [
+     2,
+     6,
+     4,
+     4,
+     8,
+     2
+    ],
+    [
+     2,
+     6,
+     4,
+     5,
+     7,
+     2
+    ],
+    [
+     2,
+     6,
+     4,
+     6,
+     6,
+     2
+    ],
+    [
+     2,
+     6,
+     4,
+     7,
+     5,
+     2
+    ],
+    [
+     2,
+     6,
+     4,
+     8,
+     4,
+     2
+    ],
+    [
+     2,
+     6,
+     4,
+     9,
+     3,
+     2
+    ],
+    [
+     2,
+     6,
+     4,
+     10,
+     2,
+     2
+    ],
+    [
+     2,
+     7,
+     3,
+     4,
+     8,
+     2
+    ],
+    [
+     2,
+     7,
+     3,
+     5,
+     7,
+     2
+    ],
+    [
+     2,
+     7,
+     3,
+     6,
+     6,
+     2
+    ],
+    [
+     2,
+     7,
+     3,
+     7,
+     5,
+     2
+    ],
+    [
+     2,
+     7,
+     3,
+     8,
+     4,
+     2
+    ],
+    [
+     2,
+     7,
+     3,
+     9,
+     3,
+     2
+    ],
+    [
+     2,
+     7,
+     3,
+     10,
+     2,
+     2
+    ],
+    [
+     2,
+     8,
+     2,
+     5,
+     7,
+     2
+    ],
+    [
+     2,
+     8,
+     2,
+     6,
+     6,
+     2
+    ],
+    [
+     2,
+     8,
+     2,
+     7,
+     5,
+     2
+    ],
+    [
+     2,
+     8,
+     2,
+     8,
+     4,
+     2
+    ],
+    [
+     2,
+     8,
+     2,
+     9,
+     3,
+     2
+    ],
+    [
+     2,
+     8,
+     2,
+     10,
+     2,
+     2
+    ],
+    [
+     2,
+     9,
+     1,
+     6,
+     6,
+     2
+    ],
+    [
+     2,
+     9,
+     1,
+     7,
+     5,
+     2
+    ],
+    [
+     2,
+     9,
+     1,
+     8,
+     4,
+     2
+    ],
+    [
+     2,
+     9,
+     1,
+     9,
+     3,
+     2
+    ],
+    [
+     2,
+     9,
+     1,
+     10,
+     2,
+     2
+    ],
+    [
+     2,
+     10,
+     0,
+     7,
+     5,
+     2
+    ],
+    [
+     2,
+     10,
+     0,
+     8,
+     4,
+     2
+    ],
+    [
+     2,
+     10,
+     0,
+     9,
+     3,
+     2
+    ],
+    [
+     2,
+     10,
+     0,
+     10,
+     2,
+     2
+    ],
+    [
+     3,
+     5,
+     5,
+     2,
+     10,
+     1
+    ],
+    [
+     3,
+     5,
+     5,
+     3,
+     9,
+     1
+    ],
+    [
+     3,
+     5,
+     5,
+     4,
+     8,
+     1
+    ],
+    [
+     3,
+     5,
+     5,
+     5,
+     7,
+     1
+    ],
+    [
+     3,
+     5,
+     5,
+     6,
+     6,
+     1
+    ],
+    [
+     3,
+     5,
+     5,
+     7,
+     5,
+     1
+    ],
+    [
+     3,
+     5,
+     5,
+     8,
+     4,
+     1
+    ],
+    [
+     3,
+     5,
+     5,
+     9,
+     3,
+     1
+    ],
+    [
+     3,
+     6,
+     4,
+     3,
+     9,
+     1
+    ],
+    [
+     3,
+     6,
+     4,
+     4,
+     8,
+     1
+    ],
+    [
+     3,
+     6,
+     4,
+     5,
+     7,
+     1
+    ],
+    [
+     3,
+     6,
+     4,
+     6,
+     6,
+     1
+    ],
+    [
+     3,
+     6,
+     4,
+     7,
+     5,
+     1
+    ],
+    [
+     3,
+     6,
+     4,
+     8,
+     4,
+     1
+    ],
+    [
+     3,
+     6,
+     4,
+     9,
+     3,
+     1
+    ],
+    [
+     3,
+     7,
+     3,
+     4,
+     8,
+     1
+    ],
+    [
+     3,
+     7,
+     3,
+     5,
+     7,
+     1
+    ],
+    [
+     3,
+     7,
+     3,
+     6,
+     6,
+     1
+    ],
+    [
+     3,
+     7,
+     3,
+     7,
+     5,
+     1
+    ],
+    [
+     3,
+     7,
+     3,
+     8,
+     4,
+     1
+    ],
+    [
+     3,
+     7,
+     3,
+     9,
+     3,
+     1
+    ],
+    [
+     3,
+     8,
+     2,
+     5,
+     7,
+     1
+    ],
+    [
+     3,
+     8,
+     2,
+     6,
+     6,
+     1
+    ],
+    [
+     3,
+     8,
+     2,
+     7,
+     5,
+     1
+    ],
+    [
+     3,
+     8,
+     2,
+     8,
+     4,
+     1
+    ],
+    [
+     3,
+     8,
+     2,
+     9,
+     3,
+     1
+    ],
+    [
+     3,
+     9,
+     1,
+     6,
+     6,
+     1
+    ],
+    [
+     3,
+     9,
+     1,
+     7,
+     5,
+     1
+    ],
+    [
+     3,
+     9,
+     1,
+     8,
+     4,
+     1
+    ],
+    [
+     3,
+     9,
+     1,
+     9,
+     3,
+     1
+    ],
+    [
+     3,
+     10,
+     0,
+     7,
+     5,
+     1
+    ],
+    [
+     3,
+     10,
+     0,
+     8,
+     4,
+     1
+    ],
+    [
+     3,
+     10,
+     0,
+     9,
+     3,
+     1
+    ],
+    [
+     4,
+     4,
+     6,
+     1,
+     11,
+     0
+    ],
+    [
+     4,
+     4,
+     6,
+     2,
+     10,
+     0
+    ],
+    [
+     4,
+     4,
+     6,
+     3,
+     9,
+     0
+    ],
+    [
+     4,
+     4,
+     6,
+     4,
+     8,
+     0
+    ],
+    [
+     4,
+     4,
+     6,
+     5,
+     7,
+     0
+    ],
+    [
+     4,
+     4,
+     6,
+     6,
+     6,
+     0
+    ],
+    [
+     4,
+     4,
+     6,
+     7,
+     5,
+     0
+    ],
+    [
+     4,
+     4,
+     6,
+     8,
+     4,
+     0
+    ],
+    [
+     4,
+     5,
+     5,
+     2,
+     10,
+     0
+    ],
+    [
+     4,
+     5,
+     5,
+     3,
+     9,
+     0
+    ],
+    [
+     4,
+     5,
+     5,
+     4,
+     8,
+     0
+    ],
+    [
+     4,
+     5,
+     5,
+     5,
+     7,
+     0
+    ],
+    [
+     4,
+     5,
+     5,
+     6,
+     6,
+     0
+    ],
+    [
+     4,
+     5,
+     5,
+     7,
+     5,
+     0
+    ],
+    [
+     4,
+     5,
+     5,
+     8,
+     4,
+     0
+    ],
+    [
+     4,
+     6,
+     4,
+     3,
+     9,
+     0
+    ],
+    [
+     4,
+     6,
+     4,
+     4,
+     8,
+     0
+    ],
+    [
+     4,
+     6,
+     4,
+     5,
+     7,
+     0
+    ],
+    [
+     4,
+     6,
+     4,
+     6,
+     6,
+     0
+    ],
+    [
+     4,
+     6,
+     4,
+     7,
+     5,
+     0
+    ],
+    [
+     4,
+     6,
+     4,
+     8,
+     4,
+     0
+    ],
+    [
+     4,
+     7,
+     3,
+     4,
+     8,
+     0
+    ],
+    [
+     4,
+     7,
+     3,
+     5,
+     7,
+     0
+    ],
+    [
+     4,
+     7,
+     3,
+     6,
+     6,
+     0
+    ],
+    [
+     4,
+     7,
+     3,
+     7,
+     5,
+     0
+    ],
+    [
+     4,
+     7,
+     3,
+     8,
+     4,
+     0
+    ],
+    [
+     4,
+     8,
+     2,
+     5,
+     7,
+     0
+    ],
+    [
+     4,
+     8,
+     2,
+     6,
+     6,
+     0
+    ],
+    [
+     4,
+     8,
+     2,
+     7,
+     5,
+     0
+    ],
+    [
+     4,
+     8,
+     2,
+     8,
+     4,
+     0
+    ],
+    [
+     4,
+     9,
+     1,
+     6,
+     6,
+     0
+    ],
+    [
+     4,
+     9,
+     1,
+     7,
+     5,
+     0
+    ],
+    [
+     4,
+     9,
+     1,
+     8,
+     4,
+     0
+    ],
+    [
+     4,
+     10,
+     0,
+     7,
+     5,
+     0
+    ],
+    [
+     4,
+     10,
+     0,
+     8,
+     4,
+     0
+    ]
+   ]
+  }
+ },
+ "models/contrib/car.py": {
+  "source": "examples/contrib/car.py (v9.15)",
+  "kind": "executed",
+  "note": "The capacity windows of the script are one slot too short; its own model has 7671 solutions, some of which violate the capacities. `solutions` comes from the script with the windows corrected.",
+  "expected": {
+   "n_solutions": 6,
+   "solutions": [
+    [
+     0,
+     1,
+     5,
+     2,
+     4,
+     3,
+     3,
+     4,
+     2,
+     5
+    ],
+    [
+     0,
+     2,
+     5,
+     1,
+     4,
+     3,
+     2,
+     4,
+     3,
+     5
+    ],
+    [
+     0,
+     2,
+     5,
+     1,
+     5,
+     3,
+     4,
+     2,
+     3,
+     4
+    ],
+    [
+     4,
+     3,
+     2,
+     4,
+     3,
+     5,
+     1,
+     5,
+     2,
+     0
+    ],
+    [
+     5,
+     2,
+     4,
+     3,
+     3,
+     4,
+     2,
+     5,
+     1,
+     0
+    ],
+    [
+     5,
+     3,
+     4,
+     2,
+     3,
+     4,
+     1,
+     5,
+     2,
+     0
+    ]
+   ],
+   "n_upstream_solutions": 7671
+  }
+ },
+ "models/contrib/crew.py": {
+  "source": "examples/contrib/crew.py (v9.15)",
+  "kind": "executed",
+  "note": "No objective and very many solutions: solve() checks the rules in Python, only the crew sizes are compared.",
+  "expected": {
+   "crew_sizes": [
+    4,
+    5,
+    5,
+    6,
+    7,
+    4,
+    5,
+    6,
+    6,
+    7
+   ]
+  }
+ },
+ "models/contrib/furniture_moving.py": {
+  "source": "examples/contrib/furniture_moving.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "objective": 3
+  }
+ },
+ "models/contrib/lectures.py": {
+  "source": "examples/contrib/lectures.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "objective": 2,
+   "colors": 3
+  }
+ },
+ "models/contrib/marathon2.py": {
+  "source": "examples/contrib/marathon2.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "solutions": [
+    [
+     2,
+     1,
+     6,
+     5,
+     4,
+     3
+    ]
+   ]
+  }
+ },
+ "models/contrib/nurse_rostering.py": {
+  "source": "examples/contrib/nurse_rostering.py (v9.15)",
+  "kind": "executed",
+  "note": "No objective and very many solutions: solve() replays the automaton in Python, only the number of nurses per shift and the total number of workdays are compared.",
+  "expected": {
+   "nurses_per_shift": [
+    [
+     3,
+     2,
+     2
+    ],
+    [
+     3,
+     2,
+     2
+    ],
+    [
+     3,
+     2,
+     2
+    ],
+    [
+     3,
+     2,
+     2
+    ],
+    [
+     3,
+     2,
+     2
+    ],
+    [
+     2,
+     1,
+     4
+    ],
+    [
+     2,
+     1,
+     4
+    ],
+    [
+     3,
+     2,
+     2
+    ],
+    [
+     3,
+     2,
+     2
+    ],
+    [
+     3,
+     2,
+     2
+    ],
+    [
+     3,
+     2,
+     2
+    ],
+    [
+     3,
+     2,
+     2
+    ],
+    [
+     2,
+     1,
+     4
+    ],
+    [
+     2,
+     1,
+     4
+    ]
+   ],
+   "workdays": 62
+  }
+ },
+ "models/contrib/nurses_cp.py": {
+  "source": "examples/contrib/nurses_cp.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "n_solutions": 18144
+  }
+ },
+ "models/contrib/organize_day.py": {
+  "source": "examples/contrib/organize_day.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "solutions": [
+    [
+     11,
+     9,
+     15,
+     10
+    ],
+    [
+     11,
+     10,
+     15,
+     9
+    ],
+    [
+     13,
+     9,
+     11,
+     10
+    ],
+    [
+     13,
+     10,
+     11,
+     9
+    ],
+    [
+     13,
+     12,
+     10,
+     9
+    ]
+   ]
+  }
+ },
+ "models/contrib/permutation_flow_shop.py": {
+  "source": "examples/contrib/permutation_flow_shop.py (v9.15)",
+  "kind": "executed",
+  "note": "The time limit of 60 s was raised so that CP-SAT can prove optimality; upstream finds the same value.",
+  "expected": {
+   "objective": 698
+  }
+ },
+ "models/contrib/photo_problem.py": {
+  "source": "examples/contrib/photo_problem.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "objective": 6,
+   "solutions": [
+    "Donald Paul Fred Mary Betty Chris Gary",
+    "Donald Paul Fred Mary Betty Gary Chris",
+    "Paul Donald Fred Mary Betty Chris Gary",
+    "Paul Donald Fred Mary Betty Gary Chris"
+   ]
+  }
+ },
+ "models/contrib/project_scheduling_sat.py": {
+  "source": "examples/contrib/project_scheduling_sat.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "objective": 10,
+   "starts": [
+    0,
+    0,
+    7,
+    3
+   ]
+  }
+ },
+ "models/contrib/rostering_with_travel.py": {
+  "source": "examples/contrib/rostering_with_travel.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "objective": 90
+  }
+ },
+ "models/contrib/scheduling_speakers.py": {
+  "source": "examples/contrib/scheduling_speakers.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "solutions": [
+    [
+     6,
+     3,
+     5,
+     2,
+     4,
+     1
+    ],
+    [
+     6,
+     4,
+     5,
+     2,
+     3,
+     1
+    ]
+   ]
+  }
+ },
+ "models/contrib/scheduling_with_transitions_sat.py": {
+  "source": "examples/contrib/scheduling_with_transitions_sat.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "objective": 79
+  }
+ },
+ "models/contrib/school_scheduling_sat.py": {
+  "source": "examples/contrib/school_scheduling_sat.py (v9.15)",
+  "kind": "executed",
+  "note": "No objective and many solutions: solve() checks the rules in Python, only the hours are compared.",
+  "expected": {
+   "class_hours": {
+    "1-A": {
+     "English": 3,
+     "Math": 3,
+     "History": 2
+    },
+    "1-B": {
+     "English": 3,
+     "Math": 3,
+     "History": 2
+    },
+    "2-A": {
+     "English": 4,
+     "Math": 2,
+     "History": 2
+    },
+    "2-B": {
+     "English": 4,
+     "Math": 2,
+     "History": 2
+    },
+    "3-A": {
+     "English": 2,
+     "Math": 4,
+     "History": 2
+    },
+    "3-B": {
+     "English": 2,
+     "Math": 4,
+     "History": 2
+    }
+   },
+   "teacher_hours": 48
+  }
+ },
+ "models/contrib/secret_santa.py": {
+  "source": "examples/contrib/secret_santa.py (v9.15)",
+  "kind": "executed",
+  "note": "The loop that prints every solution was silenced to count all of them.",
+  "expected": {
+   "n_solutions": 4089600
+  }
+ },
+ "models/contrib/secret_santa2.py": {
+  "source": "examples/contrib/secret_santa2.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "objective": 67,
+   "objective_with_single": 90
+  }
+ },
+ "models/contrib/ski_assignment.py": {
+  "source": "examples/contrib/ski_assignment.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "objective": 7
+  }
+ },
+ "models/contrib/sports_schedule_sat.py": {
+  "source": "examples/contrib/sports_schedule_sat.py (v9.15)",
+  "kind": "executed",
+  "note": "The default arguments (10 teams, 9 matches per day) are infeasible. The objective is that of 6 teams, 10 days and 3 matches per day.",
+  "expected": {
+   "default_infeasible": true,
+   "objective": 8
+  }
+ },
+ "models/contrib/stable_marriage.py": {
+  "source": "examples/contrib/stable_marriage.py (v9.15), examples/contrib/stable_marriage_sat.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "Van Hentenryck": [
+    [
+     1,
+     0,
+     4,
+     2,
+     3
+    ],
+    [
+     1,
+     2,
+     4,
+     0,
+     3
+    ],
+    [
+     3,
+     0,
+     1,
+     2,
+     4
+    ]
+   ],
+   "MathWorld": [
+    [
+     5,
+     0,
+     3,
+     7,
+     4,
+     6,
+     2,
+     1,
+     8
+    ],
+    [
+     5,
+     0,
+     3,
+     7,
+     4,
+     8,
+     2,
+     1,
+     6
+    ],
+    [
+     5,
+     3,
+     0,
+     7,
+     4,
+     6,
+     2,
+     1,
+     8
+    ],
+    [
+     5,
+     3,
+     8,
+     7,
+     2,
+     6,
+     0,
+     4,
+     1
+    ],
+    [
+     5,
+     4,
+     8,
+     7,
+     2,
+     6,
+     0,
+     3,
+     1
+    ],
+    [
+     6,
+     4,
+     8,
+     7,
+     2,
+     5,
+     0,
+     3,
+     1
+    ]
+   ],
+   "Problem 3": [
+    [
+     0,
+     1,
+     3,
+     2
+    ],
+    [
+     0,
+     2,
+     3,
+     1
+    ]
+   ],
+   "Problem4": [
+    [
+     0,
+     1,
+     3,
+     2,
+     5,
+     4
+    ],
+    [
+     0,
+     1,
+     3,
+     4,
+     5,
+     2
+    ],
+    [
+     0,
+     1,
+     3,
+     5,
+     4,
+     2
+    ]
+   ]
+  }
+ },
+ "models/contrib/steel.py": {
+  "source": "examples/contrib/steel.py (v9.15), examples/contrib/steel_lns.py (v9.15)",
+  "kind": "executed",
+  "note": "Both searches print a plan without loss, which is optimal because the loss cannot be negative.",
+  "expected": {
+   "objective": 0
+  }
+ },
+ "models/contrib/wedding_optimal_chart.py": {
+  "source": "examples/contrib/wedding_optimal_chart.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "objective": 276
+  }
+ }
+}

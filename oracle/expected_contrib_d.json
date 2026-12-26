@@ -1,0 +1,732 @@
+{
+ "models/contrib/blending.py": {
+  "source": "examples/contrib/blending.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "objective": 653.6100000000001,
+   "pure": {
+    "m0": 0.04666666666666638,
+    "m1": 0.0,
+    "m2": 0.0
+   },
+   "use": {
+    "raw0": 0.0,
+    "raw1": 0.0,
+    "scrap0": 17.41666666666666,
+    "scrap1": 30.333333333333346,
+    "ingot0": 32.0
+   },
+   "metal": {
+    "m0": 3.5500000000000003,
+    "m1": 24.849999999999994,
+    "m2": 42.6
+   }
+  }
+ },
+ "models/contrib/coloring_ip.py": {
+  "source": "examples/contrib/coloring_ip.py (v9.15)",
+  "kind": "executed",
+  "note": "many optimal colorings; solve() checks its own",
+  "expected": {
+   "objective": 4.0
+  }
+ },
+ "models/contrib/combinatorial_auction2.py": {
+  "source": "examples/contrib/combinatorial_auction2.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "objective": 54,
+   "x": [
+    0,
+    0,
+    0,
+    1,
+    1
+   ]
+  }
+ },
+ "models/contrib/covering_opl.py": {
+  "source": "examples/contrib/covering_opl.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "objective": 14,
+   "crew": [
+    23,
+    25,
+    26
+   ]
+  }
+ },
+ "models/contrib/diet1.py": {
+  "source": "examples/contrib/diet1.py, examples/contrib/diet1_b.py, examples/contrib/diet1_mip.py (v9.15)",
+  "kind": "executed",
+  "note": "diet1.py and diet1_b.py do not link the cost to the servings and print cost 0; diet1_mip.py does",
+  "expected": {
+   "objective": 90.0,
+   "servings": [
+    0.0,
+    3.0,
+    1.0,
+    0.0
+   ],
+   "objective_cost_not_linked": 0.0
+  }
+ },
+ "models/contrib/game_theory_taha.py": {
+  "source": "examples/contrib/game_theory_taha.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "objective": -0.9082568807339455,
+   "column_value": -0.9082568807339451,
+   "row_strategy": [
+    0.3944954128440369,
+    0.31192660550458723,
+    0.2935779816513762
+   ],
+   "column_strategy": [
+    0.3211009174311927,
+    0.0825688073394495,
+    0.5963302752293579
+   ]
+  }
+ },
+ "models/contrib/grocery.py": {
+  "source": "examples/contrib/grocery.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "n_solutions": 1,
+   "solutions": [
+    [
+     120,
+     125,
+     150,
+     316
+    ]
+   ]
+  }
+ },
+ "models/contrib/knapsack_cp.py": {
+  "source": "examples/contrib/knapsack_cp.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "objective": 378,
+   "x": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+   ]
+  }
+ },
+ "models/contrib/knapsack_mip.py": {
+  "source": "examples/contrib/knapsack_mip.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "objective": 261922.0,
+   "take": [
+    0.0,
+    0.0,
+    0.0,
+    154.0,
+    0.0,
+    0.0,
+    0.0,
+    913.0,
+    333.0,
+    0.0,
+    6499.0,
+    1180.0
+   ]
+  }
+ },
+ "models/contrib/least_square.py": {
+  "source": "examples/contrib/least_square.py (v9.15)",
+  "kind": "executed",
+  "note": "the script minimizes the plain sum of the residuals, not the sum of squares",
+  "expected": {
+   "objective": -144.2079729667056,
+   "scaled_coefficients": [
+    -17.274943868116022,
+    641.0550612668162,
+    -1308.0113371302689,
+    1161.9572659325527,
+    -377.7260462009846
+   ]
+  }
+ },
+ "models/contrib/map.py": {
+  "source": "examples/contrib/map.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "n_solutions": 36,
+   "solutions": [
+    [
+     1,
+     1,
+     2,
+     3,
+     2,
+     4
+    ],
+    [
+     1,
+     1,
+     2,
+     3,
+     4,
+     4
+    ],
+    [
+     1,
+     1,
+     2,
+     4,
+     2,
+     3
+    ],
+    [
+     1,
+     1,
+     2,
+     4,
+     3,
+     3
+    ],
+    [
+     1,
+     1,
+     3,
+     2,
+     3,
+     4
+    ],
+    [
+     1,
+     1,
+     3,
+     2,
+     4,
+     4
+    ],
+    [
+     1,
+     1,
+     3,
+     4,
+     2,
+     2
+    ],
+    [
+     1,
+     1,
+     3,
+     4,
+     3,
+     2
+    ],
+    [
+     1,
+     1,
+     4,
+     2,
+     3,
+     3
+    ],
+    [
+     1,
+     1,
+     4,
+     2,
+     4,
+     3
+    ],
+    [
+     1,
+     1,
+     4,
+     3,
+     2,
+     2
+    ],
+    [
+     1,
+     1,
+     4,
+     3,
+     4,
+     2
+    ],
+    [
+     1,
+     2,
+     2,
+     3,
+     2,
+     4
+    ],
+    [
+     1,
+     2,
+     2,
+     3,
+     4,
+     4
+    ],
+    [
+     1,
+     2,
+     2,
+     4,
+     2,
+     3
+    ],
+    [
+     1,
+     2,
+     2,
+     4,
+     3,
+     3
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     2,
+     2
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     3,
+     2
+    ],
+    [
+     1,
+     2,
+     4,
+     3,
+     2,
+     2
+    ],
+    [
+     1,
+     2,
+     4,
+     3,
+     4,
+     2
+    ],
+    [
+     1,
+     3,
+     2,
+     4,
+     2,
+     3
+    ],
+    [
+     1,
+     3,
+     2,
+     4,
+     3,
+     3
+    ],
+    [
+     1,
+     3,
+     3,
+     2,
+     3,
+     4
+    ],
+    [
+     1,
+     3,
+     3,
+     2,
+     4,
+     4
+    ],
+    [
+     1,
+     3,
+     3,
+     4,
+     2,
+     2
+    ],
+    [
+     1,
+     3,
+     3,
+     4,
+     3,
+     2
+    ],
+    [
+     1,
+     3,
+     4,
+     2,
+     3,
+     3
+    ],
+    [
+     1,
+     3,
+     4,
+     2,
+     4,
+     3
+    ],
+    [
+     1,
+     4,
+     2,
+     3,
+     2,
+     4
+    ],
+    [
+     1,
+     4,
+     2,
+     3,
+     4,
+     4
+    ],
+    [
+     1,
+     4,
+     3,
+     2,
+     3,
+     4
+    ],
+    [
+     1,
+     4,
+     3,
+     2,
+     4,
+     4
+    ],
+    [
+     1,
+     4,
+     4,
+     2,
+     3,
+     3
+    ],
+    [
+     1,
+     4,
+     4,
+     2,
+     4,
+     3
+    ],
+    [
+     1,
+     4,
+     4,
+     3,
+     2,
+     2
+    ],
+    [
+     1,
+     4,
+     4,
+     3,
+     4,
+     2
+    ]
+   ]
+  }
+ },
+ "models/contrib/max_flow_winston1.py": {
+  "source": "examples/contrib/max_flow_winston1.py (v9.15)",
+  "kind": "executed",
+  "note": "several optimal flows",
+  "expected": {
+   "objective": 3
+  }
+ },
+ "models/contrib/p_median.py": {
+  "source": "examples/contrib/p_median.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "objective": 670,
+   "open": [
+    1,
+    0,
+    1
+   ]
+  }
+ },
+ "models/contrib/post_office_problem2.py": {
+  "source": "examples/contrib/post_office_problem2.py (v9.15)",
+  "kind": "executed",
+  "note": "the staffing constraints of the script do not match its start days; objective_start_day is from the script with the two excluded days changed from i+5, i+6 to i+1, i+2",
+  "expected": {
+   "objective": 15800,
+   "objective_start_day": 15300
+  }
+ },
+ "models/contrib/production.py": {
+  "source": "examples/contrib/production.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "objective": 372.0,
+   "inside": {
+    "kluski": 40.0,
+    "capellini": 0.0,
+    "fettucine": 0.0
+   },
+   "outside": {
+    "kluski": 60.0,
+    "capellini": 200.0,
+    "fettucine": 300.0
+   },
+   "inside_reduced_cost": {
+    "kluski": 0.0,
+    "capellini": 0.06000000000000005,
+    "fettucine": 0.020000000000000018
+   },
+   "outside_reduced_cost": {
+    "kluski": 0.0,
+    "capellini": 0.0,
+    "fettucine": 0.0
+   }
+  }
+ },
+ "models/contrib/set_covering.py": {
+  "source": "examples/contrib/set_covering.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "objective": 2,
+   "stations": [
+    2,
+    4
+   ]
+  }
+ },
+ "models/contrib/set_covering2.py": {
+  "source": "examples/contrib/set_covering2.py (v9.15)",
+  "kind": "executed",
+  "note": "several optimal covers; solve() checks its own",
+  "expected": {
+   "objective": 4
+  }
+ },
+ "models/contrib/set_covering3.py": {
+  "source": "examples/contrib/set_covering3.py (v9.15)",
+  "kind": "executed",
+  "note": "several optimal covers; solve() checks its own",
+  "expected": {
+   "objective": 2
+  }
+ },
+ "models/contrib/set_covering4.py": {
+  "source": "examples/contrib/set_covering4.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "partition_cost": 49,
+   "partition": [
+    3,
+    5,
+    9
+   ],
+   "covering_cost": 45,
+   "covering": [
+    4,
+    8,
+    10
+   ]
+  }
+ },
+ "models/contrib/set_covering_deployment.py": {
+  "source": "examples/contrib/set_covering_deployment.py (v9.15)",
+  "kind": "executed",
+  "note": "several optimal covers; solve() checks its own",
+  "expected": {
+   "objective": 4
+  }
+ },
+ "models/contrib/set_covering_skiena.py": {
+  "source": "examples/contrib/set_covering_skiena.py (v9.15)",
+  "kind": "executed",
+  "note": "several optimal covers; solve() checks its own",
+  "expected": {
+   "objective": 3
+  }
+ },
+ "models/contrib/set_partition.py": {
+  "source": "examples/contrib/set_partition.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "n_solutions": 7,
+   "first_sets": [
+    [
+     1,
+     2,
+     7,
+     8,
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     1,
+     3,
+     6,
+     8,
+     10,
+     12,
+     13,
+     15
+    ],
+    [
+     1,
+     3,
+     6,
+     9,
+     10,
+     11,
+     12,
+     16
+    ],
+    [
+     1,
+     4,
+     5,
+     8,
+     10,
+     11,
+     14,
+     15
+    ],
+    [
+     1,
+     4,
+     6,
+     7,
+     9,
+     12,
+     14,
+     15
+    ],
+    [
+     1,
+     4,
+     6,
+     7,
+     10,
+     11,
+     13,
+     16
+    ],
+    [
+     1,
+     5,
+     6,
+     7,
+     8,
+     11,
+     14,
+     16
+    ]
+   ],
+   "sums": [
+    68
+   ],
+   "sums_squared": [
+    748
+   ]
+  }
+ },
+ "models/contrib/stigler_contrib.py": {
+  "source": "examples/contrib/stigler_contrib.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "objective": 0.10866227820675683,
+   "total_cost": 39.68889711501794,
+   "annual_cost": {
+    "Wheat Flour (Enriched)": 10.78183727733734,
+    "Liver (Beef)": 0.6912565504300979,
+    "Cabbage": 4.096072473654415,
+    "Spinach": 1.8290479854713793,
+    "Navy Beans, Dried": 22.290682828124705
+   },
+   "quantity": {
+    "Wheat Flour (Enriched)": 29.949547992603723,
+    "Liver (Beef)": 2.5793154866794694,
+    "Cabbage": 110.7046614501193,
+    "Spinach": 22.58083932680715,
+    "Navy Beans, Dried": 377.8081835275373
+   }
+  }
+ },
+ "models/contrib/subset_sum.py": {
+  "source": "examples/contrib/subset_sum.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "n_solutions": 1,
+   "solutions": [
+    [
+     2,
+     4,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "n_bags": [
+    6
+   ]
+  }
+ },
+ "models/contrib/volsay.py": {
+  "source": "examples/contrib/volsay.py, examples/contrib/volsay2.py (v9.15)",
+  "kind": "executed",
+  "expected": {
+   "objective": 2300.0,
+   "production": {
+    "Gas": 20.0,
+    "Chloride": 30.0
+   },
+   "reduced_cost": {
+    "Gas": 0.0,
+    "Chloride": 0.0
+   }
+  }
+ },
+ "models/contrib/volsay3.py": {
+  "source": "examples/contrib/volsay3.py (v9.15)",
+  "kind": "executed",
+  "note": "all plans between (20, 30) and (6.67, 40) are optimal; the reduced costs are unique",
+  "expected": {
+   "objective": 1800.0,
+   "reduced_cost": {
+    "Gas": 0.0,
+    "Chloride": 0.0
+   }
+  }
+ }
+}
